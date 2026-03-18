@@ -5,7 +5,7 @@ module "publicdocuments" {
   source = "git::https://github.com/dvestal/vplatform.git//objectstorage?ref=v0.0.1"
 
   project     = var.project
-  bucket_name = "${var.project}-alpha-publicdocuments"
+  bucket_name = "${var.project}-poseidon-publicdocuments"
   location    = var.location
 }
 
@@ -13,6 +13,6 @@ module "privateassets" {
   source = "git::https://github.com/dvestal/vplatform.git//objectstorage?ref=v0.0.1"
 
   project     = var.project
-  bucket_name = "${var.project}-alpha-privateassets"
+  bucket_name = "${var.project}-poseidon-privateassets"
   location    = var.location
 }
